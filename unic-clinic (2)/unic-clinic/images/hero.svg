@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg-main" x1="0%" y1="0%" x2="60%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E1810"/>
+      <stop offset="60%" style="stop-color:#2A2018"/>
+      <stop offset="100%" style="stop-color:#1A1410"/>
+    </linearGradient>
+    <linearGradient id="sk-face" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" style="stop-color:#F2C890"/>
+      <stop offset="50%" style="stop-color:#E0A868"/>
+      <stop offset="100%" style="stop-color:#C88848"/>
+    </linearGradient>
+    <linearGradient id="sk-neck" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8B878"/>
+      <stop offset="100%" style="stop-color:#C88848"/>
+    </linearGradient>
+    <linearGradient id="hair-main" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" style="stop-color:#3A2210"/>
+      <stop offset="40%" style="stop-color:#1E1008"/>
+      <stop offset="100%" style="stop-color:#0A0604"/>
+    </linearGradient>
+    <linearGradient id="hair-shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6A4420;stop-opacity:0.7"/>
+      <stop offset="100%" style="stop-color:#6A4420;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="coat-main" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F8F5F0"/>
+      <stop offset="50%" style="stop-color:#EEE8E0"/>
+      <stop offset="100%" style="stop-color:#E0D8CC"/>
+    </linearGradient>
+    <linearGradient id="coat-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C8C0B0"/>
+      <stop offset="100%" style="stop-color:#A8A090"/>
+    </linearGradient>
+    <linearGradient id="gold-g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4AE72"/>
+      <stop offset="50%" style="stop-color:#C9A96E"/>
+      <stop offset="100%" style="stop-color:#9B7A42"/>
+    </linearGradient>
+    <linearGradient id="lips-upper" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#C07060"/>
+      <stop offset="100%" style="stop-color:#A05040"/>
+    </linearGradient>
+    <linearGradient id="lips-lower" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#C87868"/>
+      <stop offset="100%" style="stop-color:#A85848"/>
+    </linearGradient>
+    <linearGradient id="tooth-g" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FEFEFE"/>
+      <stop offset="100%" style="stop-color:#E8E4DC"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" style="stop-color:#C9A96E;stop-opacity:0.18"/>
+      <stop offset="100%" style="stop-color:#C9A96E;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="rim-light" cx="90%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:#F8E8C0;stop-opacity:0.12"/>
+      <stop offset="100%" style="stop-color:#F8E8C0;stop-opacity:0"/>
+    </radialGradient>
+    <linearGradient id="fade-btm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A1410;stop-opacity:0"/>
+      <stop offset="75%" style="stop-color:#1A1410;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#1A1410;stop-opacity:0.85"/>
+    </linearGradient>
+    <linearGradient id="fade-left" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F9F6F1;stop-opacity:1"/>
+      <stop offset="25%" style="stop-color:#F9F6F1;stop-opacity:0.4"/>
+      <stop offset="50%" style="stop-color:#F9F6F1;stop-opacity:0"/>
+    </linearGradient>
+    <filter id="blur-soft"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur-med"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blur-big"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <rect width="800" height="1000" fill="url(#bg-main)"/>
+  <rect width="800" height="1000" fill="url(#ambient)"/>
+  <rect width="800" height="1000" fill="url(#rim-light)"/>
+  <circle cx="680" cy="120" r="180" fill="rgba(201,169,110,0.04)" filter="url(#blur-big)"/>
+  <circle cx="120" cy="800" r="150" fill="rgba(201,169,110,0.03)" filter="url(#blur-big)"/>
+
+  <!-- Decorative lines -->
+  <line x1="60" y1="50" x2="200" y2="50" stroke="#C9A96E" stroke-width="0.5" opacity="0.3"/>
+  <line x1="600" y1="50" x2="740" y2="50" stroke="#C9A96E" stroke-width="0.5" opacity="0.3"/>
+  <path d="M 60 50 L 60 90" stroke="#C9A96E" stroke-width="0.5" opacity="0.3"/>
+  <path d="M 740 50 L 740 90" stroke="#C9A96E" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- BODY / LAB COAT -->
+  <path d="M 50 1000 Q 100 820 200 760 Q 280 720 340 700 L 340 580 L 460 580 L 460 700 Q 520 720 600 760 Q 700 820 750 1000 Z" fill="url(#coat-main)"/>
+  <path d="M 340 580 L 310 660 L 260 640 L 290 580 Z" fill="url(#coat-shadow)"/>
+  <path d="M 460 580 L 490 660 L 540 640 L 510 580 Z" fill="#E8E2D8"/>
+  <path d="M 340 580 Q 380 620 400 620 Q 420 620 460 580 Q 440 600 400 608 Q 360 600 340 580 Z" fill="#E0D8CC"/>
+  <line x1="400" y1="620" x2="400" y2="1000" stroke="#D8D0C4" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="385" cy="700" r="6" fill="#D0C8BC"/>
+  <circle cx="385" cy="700" r="4" fill="#C8C0B4"/>
+  <circle cx="383" cy="760" r="6" fill="#D0C8BC"/>
+  <circle cx="383" cy="760" r="4" fill="#C8C0B4"/>
+  <!-- Pocket -->
+  <path d="M 175 820 Q 180 815 240 818 Q 245 823 240 858 Q 235 863 180 860 Q 175 855 175 820 Z" fill="rgba(0,0,0,0.05)" stroke="#C8C0B0" stroke-width="1"/>
+  <path d="M 174 830 Q 200 824 242 828 L 240 838 Q 200 834 176 838 Z" fill="#D8D0C4"/>
+
+  <!-- Stethoscope -->
+  <path d="M 340 620 Q 310 660 295 700 Q 280 740 296 775 Q 312 810 340 820 Q 368 810 384 790" fill="none" stroke="#8A8078" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 460 620 Q 490 660 505 700 Q 520 740 505 775 Q 490 810 462 820 Q 450 816 444 808" fill="none" stroke="#8A8078" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="400" cy="830" r="18" fill="#7A7068" stroke="#C9A96E" stroke-width="1.5"/>
+  <circle cx="400" cy="830" r="12" fill="#9A8878"/>
+  <circle cx="400" cy="830" r="6" fill="#6A6058"/>
+  <circle cx="290" cy="618" r="8" fill="#8A8078"/>
+  <circle cx="510" cy="618" r="8" fill="#8A8078"/>
+
+  <!-- Name badge -->
+  <rect x="190" y="720" width="100" height="36" rx="3" fill="white" opacity="0.9"/>
+  <text x="240" y="736" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#C9A96E" letter-spacing="1">DRA.</text>
+  <text x="240" y="748" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A1410" letter-spacing="0.5">Gabriela Lima</text>
+
+  <!-- NECK -->
+  <rect x="358" y="490" width="84" height="100" rx="42" fill="url(#sk-neck)"/>
+  <path d="M 358 510 Q 355 550 360 590" stroke="rgba(150,80,20,0.25)" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M 442 510 Q 445 550 440 590" stroke="rgba(150,80,20,0.25)" stroke-width="12" fill="none" stroke-linecap="round"/>
+
+  <!-- FACE shadow depth -->
+  <ellipse cx="408" cy="318" rx="165" ry="190" fill="rgba(30,15,5,0.3)" filter="url(#blur-med)"/>
+  <!-- Main face -->
+  <ellipse cx="400" cy="305" rx="162" ry="188" fill="url(#sk-face)"/>
+  <!-- Jaw -->
+  <path d="M 238 340 Q 232 390 256 435 Q 300 490 370 506 Q 400 512 430 506 Q 470 490 544 435 Q 568 390 562 340 Q 540 370 520 390 Q 480 420 400 428 Q 320 420 280 390 Q 260 370 238 340 Z" fill="url(#sk-face)"/>
+  <!-- Face shadow left -->
+  <path d="M 238 280 Q 232 340 248 400 Q 266 440 290 460" stroke="rgba(130,70,20,0.3)" stroke-width="30" fill="none" stroke-linecap="round" filter="url(#blur-soft)"/>
+  <!-- Cheek highlight -->
+  <ellipse cx="488" cy="345" rx="45" ry="32" fill="rgba(255,220,170,0.18)" filter="url(#blur-soft)"/>
+  <!-- Cheek blush -->
+  <ellipse cx="300" cy="358" rx="38" ry="26" fill="rgba(220,100,80,0.1)" filter="url(#blur-med)"/>
+  <ellipse cx="500" cy="358" rx="38" ry="26" fill="rgba(220,100,80,0.1)" filter="url(#blur-med)"/>
+
+  <!-- HAIR -->
+  <ellipse cx="400" cy="190" rx="178" ry="120" fill="url(#hair-main)"/>
+  <path d="M 238 250 Q 218 320 222 400 Q 226 460 238 510" stroke="#1E1008" stroke-width="50" fill="none" stroke-linecap="round"/>
+  <path d="M 562 250 Q 582 320 578 400 Q 574 460 562 510" stroke="#1E1008" stroke-width="50" fill="none" stroke-linecap="round"/>
+  <path d="M 240 200 Q 260 140 320 118 Q 360 104 400 102 Q 440 104 480 118 Q 540 140 560 200" fill="url(#hair-main)"/>
+  <!-- Hair shine -->
+  <path d="M 310 120 Q 350 148 370 190" stroke="url(#hair-shine)" stroke-width="22" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 360 108 Q 385 135 392 172" stroke="url(#hair-shine)" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <!-- Hair wave detail -->
+  <path d="M 228 300 Q 220 340 228 375" stroke="#2A1A08" stroke-width="16" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 572 300 Q 580 340 572 375" stroke="#2A1A08" stroke-width="16" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <!-- Hair bun -->
+  <ellipse cx="400" cy="118" rx="72" ry="48" fill="#1A0E06"/>
+  <ellipse cx="400" cy="110" rx="62" ry="40" fill="#251208"/>
+  <path d="M 345 110 Q 372 94 400 92 Q 428 94 455 110" fill="none" stroke="#3A2010" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Gold hair pin -->
+  <line x1="430" y1="88" x2="458" y2="112" stroke="#C9A96E" stroke-width="2" opacity="0.8"/>
+  <circle cx="432" cy="86" r="4" fill="#C9A96E"/>
+
+  <!-- EARS -->
+  <ellipse cx="240" cy="318" rx="18" ry="24" fill="url(#sk-face)"/>
+  <ellipse cx="240" cy="318" rx="11" ry="15" fill="#C88848" opacity="0.35"/>
+  <ellipse cx="560" cy="318" rx="18" ry="24" fill="url(#sk-face)"/>
+  <ellipse cx="560" cy="318" rx="11" ry="15" fill="#C88848" opacity="0.35"/>
+
+  <!-- EARRINGS (gold drop) -->
+  <circle cx="240" cy="310" r="7" fill="url(#gold-g)"/>
+  <line x1="240" y1="317" x2="240" y2="338" stroke="#C9A96E" stroke-width="1.8" opacity="0.9"/>
+  <ellipse cx="240" cy="344" rx="6" ry="9" fill="url(#gold-g)" opacity="0.95"/>
+  <ellipse cx="238" cy="341" rx="2" ry="3" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="560" cy="310" r="7" fill="url(#gold-g)"/>
+  <line x1="560" y1="317" x2="560" y2="338" stroke="#C9A96E" stroke-width="1.8" opacity="0.9"/>
+  <ellipse cx="560" cy="344" rx="6" ry="9" fill="url(#gold-g)" opacity="0.95"/>
+  <ellipse cx="558" cy="341" rx="2" ry="3" fill="rgba(255,255,255,0.4)"/>
+
+  <!-- EYEBROWS -->
+  <path d="M 296 222 Q 320 210 350 216 Q 358 218 362 224" stroke="#2A1408" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M 298 224 Q 322 213 350 218" stroke="#3A2010" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 438 224 Q 442 218 452 216 Q 480 210 504 222" stroke="#2A1408" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M 450 218 Q 478 213 502 224" stroke="#3A2010" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- EYES -->
+  <ellipse cx="325" cy="258" rx="38" ry="22" fill="rgba(80,30,10,0.15)" filter="url(#blur-soft)"/>
+  <ellipse cx="475" cy="258" rx="38" ry="22" fill="rgba(80,30,10,0.15)" filter="url(#blur-soft)"/>
+  <!-- Left eye -->
+  <ellipse cx="325" cy="262" rx="34" ry="18" fill="#FAFAF8"/>
+  <ellipse cx="325" cy="262" rx="20" ry="18" fill="#1A1008"/>
+  <ellipse cx="325" cy="262" rx="16" ry="14" fill="#2E1C0C"/>
+  <ellipse cx="325" cy="262" rx="9" ry="9" fill="#0A0604"/>
+  <circle cx="332" cy="255" r="5" fill="white" opacity="0.88"/>
+  <circle cx="330" cy="264" r="2.5" fill="white" opacity="0.4"/>
+  <!-- Right eye -->
+  <ellipse cx="475" cy="262" rx="34" ry="18" fill="#FAFAF8"/>
+  <ellipse cx="475" cy="262" rx="20" ry="18" fill="#1A1008"/>
+  <ellipse cx="475" cy="262" rx="16" ry="14" fill="#2E1C0C"/>
+  <ellipse cx="475" cy="262" rx="9" ry="9" fill="#0A0604"/>
+  <circle cx="482" cy="255" r="5" fill="white" opacity="0.88"/>
+  <circle cx="480" cy="264" r="2.5" fill="white" opacity="0.4"/>
+  <!-- Eyelid lines -->
+  <path d="M 291 258 Q 312 245 345 250 Q 354 252 358 258" stroke="#0A0604" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 442 258 Q 446 252 455 250 Q 488 245 509 258" stroke="#0A0604" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Lower lash lines -->
+  <path d="M 292 266 Q 312 274 342 272" stroke="#3A2010" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 458 272 Q 488 274 508 266" stroke="#3A2010" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <!-- Lash flicks left -->
+  <line x1="294" y1="258" x2="287" y2="249" stroke="#0A0604" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="301" y1="253" x2="295" y2="243" stroke="#0A0604" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="309" y1="249" x2="305" y2="239" stroke="#0A0604" stroke-width="1.3" stroke-linecap="round"/>
+  <!-- Lash flicks right -->
+  <line x1="506" y1="258" x2="513" y2="249" stroke="#0A0604" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="499" y1="253" x2="505" y2="243" stroke="#0A0604" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="491" y1="249" x2="495" y2="239" stroke="#0A0604" stroke-width="1.3" stroke-linecap="round"/>
+  <!-- Eye shadow -->
+  <ellipse cx="325" cy="248" rx="34" ry="9" fill="rgba(120,50,20,0.2)" filter="url(#blur-soft)"/>
+  <ellipse cx="475" cy="248" rx="34" ry="9" fill="rgba(120,50,20,0.2)" filter="url(#blur-soft)"/>
+
+  <!-- NOSE -->
+  <path d="M 390 280 Q 382 310 380 338 Q 379 355 386 365" stroke="rgba(160,90,30,0.3)" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 410 280 Q 418 310 420 338 Q 421 355 414 365" stroke="rgba(160,90,30,0.2)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="400" cy="372" rx="22" ry="14" fill="rgba(180,100,40,0.15)" filter="url(#blur-soft)"/>
+  <ellipse cx="382" cy="376" rx="13" ry="8" fill="rgba(130,60,20,0.3)"/>
+  <ellipse cx="418" cy="376" rx="13" ry="8" fill="rgba(130,60,20,0.3)"/>
+  <ellipse cx="381" cy="377" rx="8" ry="5" fill="rgba(80,30,10,0.4)"/>
+  <ellipse cx="419" cy="377" rx="8" ry="5" fill="rgba(80,30,10,0.4)"/>
+  <ellipse cx="396" cy="358" rx="6" ry="10" fill="rgba(255,220,160,0.25)"/>
+
+  <!-- LIPS -->
+  <path d="M 336 408 Q 360 396 384 400 Q 400 398 416 400 Q 440 396 464 408 Q 444 403 420 404 Q 408 403 400 404 Q 392 403 380 404 Q 356 403 336 408 Z" fill="url(#lips-upper)"/>
+  <path d="M 376 400 Q 388 393 400 395 Q 412 393 424 400" fill="rgba(160,60,50,0.4)"/>
+  <path d="M 336 408 Q 358 434 380 442 Q 400 448 420 442 Q 442 434 464 408 Q 442 430 420 436 Q 400 441 380 436 Q 358 430 336 408 Z" fill="url(#lips-lower)"/>
+  <ellipse cx="400" cy="416" rx="30" ry="9" fill="rgba(255,255,255,0.2)"/>
+  <ellipse cx="388" cy="413" rx="14" ry="5" fill="rgba(255,255,255,0.28)"/>
+  <!-- Teeth -->
+  <path d="M 348 412 Q 400 422 452 412 Q 400 418 348 412 Z" fill="url(#tooth-g)" opacity="0.7"/>
+
+  <!-- Gold ring decorations -->
+  <circle cx="400" cy="310" r="220" fill="none" stroke="#C9A96E" stroke-width="0.4" opacity="0.18"/>
+  <circle cx="400" cy="310" r="240" fill="none" stroke="#C9A96E" stroke-width="0.3" opacity="0.1"/>
+  <polygon points="400,68 406,78 400,88 394,78" fill="#C9A96E" opacity="0.6"/>
+
+  <!-- Watermark -->
+  <text x="400" y="972" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#C9A96E" opacity="0.35" letter-spacing="7">UNIC CLINIC</text>
+  <line x1="280" y1="978" x2="340" y2="978" stroke="#C9A96E" stroke-width="0.5" opacity="0.25"/>
+  <line x1="460" y1="978" x2="520" y2="978" stroke="#C9A96E" stroke-width="0.5" opacity="0.25"/>
+
+  <!-- FINAL OVERLAYS -->
+  <rect y="680" width="800" height="320" fill="url(#fade-btm)"/>
+  <rect width="160" height="1000" fill="url(#fade-left)"/>
+</svg>
